@@ -6,7 +6,7 @@
 - [Communication Functions](Communication-Functions) ("comm.c")
 - [OS Functions](OS-Functions) ("os.c")
 
-*Only for Techage:*
+**For Techage only:**
 
 - [Techage command reference](https://github.com/joe7575/beduino/blob/main/BEPs/bep-005_ta_cmnd.md)
 - [Techage I/O Module Functions](https://github.com/joe7575/techage/blob/master/manuals/ta_iom.md)

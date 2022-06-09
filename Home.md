@@ -3,6 +3,8 @@
 - [Beduino manual](https://github.com/joe7575/beduino/blob/main/manual/manual_EN.md)
 - [Programming Language](https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference)
 - [Techage command reference](https://github.com/joe7575/beduino/blob/main/BEPs/bep-005_ta_cmnd.md)
-- [Standard Library Functions](https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference) "stdio.asm", "stdlib.asm", "math.asm", "mem.asm"
-- [Communication Functions](Communication-Functions) "comm.c"
-- [OS Functions](OS-Functions) "os.c"
+- [Standard Library Functions](https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference) ("stdio.asm", "stdlib.asm", "math.asm", "mem.asm")
+- [Communication Functions](Communication-Functions) ("comm.c")
+- [OS Functions](OS-Functions) ("os.c")
+- [Techage I/O Module Functions]()
+- [Techage Key/Value Store Functions]()

@@ -1,4 +1,4 @@
-## OS Functions
+## 
 
 Beduino supports the following "OS" like function:
 

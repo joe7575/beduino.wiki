@@ -1,7 +1,14 @@
-// Send a message via router.
-func send_msg(address, msg) {
-  system(0x040, address, msg);
-}
+### send_msg
+
+Send a message via router.
+
+- *address* is the number of the destination block
+- *msg* is message (array/string)
+
+```c
+send_msg(address, msg)
+```
+
 ### recv_msg
 
 Receive a message via router.
@@ -18,6 +25,7 @@ recv_msg(buff, size)
 
 Send a message to the broker.
 
+- *address* is the number of the broker
 - *topic* is the message topic number
 - *msg* is message payload (array/string)
 
@@ -30,6 +38,7 @@ publish_msg(address, topic, msg)
 Read a message from the broker.
 Function returns 1 (success) or 0 (no msg).
 
+- *address* is the number of the broker
 - *topic* is the message topic number
 - *buff* is for the message
 - *size* is the size of *buff* in words

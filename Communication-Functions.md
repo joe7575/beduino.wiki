@@ -1,6 +1,7 @@
 ### send_msg
 
 Send a message via router.
+
 Note: Word 0 of each messages buffer is the *msg size*, which is the number of words without the *msg size* word itself!
 
 - *address* is the number of the destination block
@@ -25,6 +26,7 @@ recv_msg(buff, size)
 ### publish_msg
 
 Send a message to the broker.
+
 Note: Word 0 of each messages buffer is the *msg size*, which is the number of words without the *msg size* word itself!
 
 - *address* is the number of the broker

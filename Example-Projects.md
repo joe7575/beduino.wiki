@@ -5,9 +5,9 @@
 See [Elevator](Elevator)
 
 
-### Stop Watch
+### Stopwatch
 
 ![screenshot_20220710_122936](https://user-images.githubusercontent.com/17710938/178143049-69cae954-b8d7-4d42-80c6-d1f426de8489.png)
 
-See [Stop Watch](Stop-Watch)
+See [Stopwatch](Stopwatch)
 

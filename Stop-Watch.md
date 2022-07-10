@@ -262,6 +262,7 @@ It uses the Beduino 14-Segment displays.
 ### References:
 
 - [First Steps YT Video](https://youtu.be/Dbn19YcltTk)
+- [Stop Watch YT Video](https://youtu.be/zAsr5YWTmvs)
 - [Programming language](https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference)
 - [EEPROM functions](https://github.com/joe7575/beduino/wiki/EEPROM-Functions)
 - [14-Segment-Display](https://github.com/joe7575/beduino/wiki/14-Segment-Display)

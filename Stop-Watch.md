@@ -2,11 +2,6 @@
 
 Example of a stop watch with displays for the last 5 results and the top 5 results.
 
-It has a start and a stop button. The start button can be placed far away (The controller's map block does not need to be loaded for the clock to start, the timings are stored in the TA4 buttons).
-
-> **Note:**
-Both buttons must be configured with the open-end wrench (Techage Info Tool) so that they only send a "1" and no on/off sequence.
-
 The program is divided into 4 files:
 
 #### `sw_init.c` with configuration parameters
@@ -251,4 +246,21 @@ func loop() {
 
 ![stopuhr](https://user-images.githubusercontent.com/17710938/178140471-2018fc32-cafb-4006-b6b7-ff7073541099.png)
 
+### Building Instructions
+
+The stop watch has a start and a stop button. The start button can be placed far away (The controller's map block does not need to be loaded for the clock to start, the timings are stored in the TA4 buttons).
+
+> **Note:**
+Both buttons must be configured with the open-end wrench (Techage Info Tool) so that they only send a "1" and no on/off sequence.
+
 The stop watch needs two I/O modules and two techage XL displays.
+
+The Beduino controller must be equipped with EEPROM chip to be able to store the top 5 result.
+
+It uses the Beduino 14-Segment displays.
+
+### References:
+
+- (Programming language)[https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference]
+- (Beduino techage commands)[https://github.com/joe7575/beduino/blob/main/BEPs/bep-005_ta_cmnd.md]
+- [First Steps YT Video](https://youtu.be/Dbn19YcltTk)

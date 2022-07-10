@@ -1,4 +1,4 @@
-![stopuhr](https://user-images.githubusercontent.com/17710938/178140471-2018fc32-cafb-4006-b6b7-ff7073541099.png)
+![screenshot_20220710_122936](https://user-images.githubusercontent.com/17710938/178141154-82ca6448-44ac-48b1-ae8d-ddb4b74f8018.png)
 
 Example of a stop watch with displays for the last 5 results and the top 5 results.
 
@@ -247,3 +247,4 @@ func loop() {
 }
 ```
 
+![stopuhr](https://user-images.githubusercontent.com/17710938/178140471-2018fc32-cafb-4006-b6b7-ff7073541099.png)

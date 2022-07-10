@@ -36,6 +36,9 @@ e2p_read_block(address, buffer, number);
 **Example:**
 
 ```c
+const SIZE = 10;
+static var buff[SIZE];
+
 e2p_read_block(0x100, buff, SIZE);
 ```
 
@@ -54,5 +57,7 @@ e2p_write_block(address, buffer, number);
 **Example:**
 
 ```c
-e2p_write_block(0x100, buff, SIZE);
+static var buff[] = {1, 2, 3, 4, 5};
+
+e2p_write_block(0x100, buff, 5);
 ```

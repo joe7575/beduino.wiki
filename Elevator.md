@@ -1,6 +1,6 @@
 ![elevator](https://forum.minetest.net/download/file.php?id=26103)
 
-See [YT Video](https://youtu.be/3HYLsLT56fQ)
+See [YT Video](https://youtu.be/3HYLsLT56fQ) (German language with English subtitles)
 
 
 ### File `linit.c`

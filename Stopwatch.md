@@ -1,6 +1,6 @@
 ![screenshot_20220710_122936](https://user-images.githubusercontent.com/17710938/178141154-82ca6448-44ac-48b1-ae8d-ddb4b74f8018.png)
 
-Example of a stop watch with displays for the last 5 results and the top 5 results.
+Example of a stopwatch with displays for the last 5 results and the top 5 results.
 
 The program is divided into 4 files:
 
@@ -248,12 +248,12 @@ func loop() {
 
 ### Building Instructions
 
-The stop watch has a start and a stop button. The start button can be placed far away (The controller's map block does not need to be loaded for the clock to start, the timings are stored in the TA4 buttons).
+The stopwatch has a start and a stop button. The start button can be placed far away (The controller's map block does not need to be loaded for the clock to start, the timings are stored in the TA4 buttons).
 
 > **Note:**
 Both buttons must be configured with the open-end wrench (Techage Info Tool) so that they only send a "1" and no on/off sequence.
 
-The stop watch needs two I/O modules and two techage XL displays.
+The stopwatch needs two I/O modules and two techage XL displays.
 
 The Beduino controller must be equipped with EEPROM chip to be able to store the top 5 result.
 
@@ -262,7 +262,7 @@ It uses the Beduino 14-Segment displays.
 ### References:
 
 - [First Steps YT Video](https://youtu.be/Dbn19YcltTk)
-- [Stop Watch YT Video](https://youtu.be/zAsr5YWTmvs)
+- [Stopwatch YT Video](https://youtu.be/zAsr5YWTmvs)
 - [Programming language](https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference)
 - [EEPROM functions](https://github.com/joe7575/beduino/wiki/EEPROM-Functions)
 - [14-Segment-Display](https://github.com/joe7575/beduino/wiki/14-Segment-Display)

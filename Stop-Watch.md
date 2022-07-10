@@ -247,4 +247,8 @@ func loop() {
 }
 ```
 
+### Configuration of the I/O Ports
+
 ![stopuhr](https://user-images.githubusercontent.com/17710938/178140471-2018fc32-cafb-4006-b6b7-ff7073541099.png)
+
+The stop watch needs two I/O modules and two techage XL displays.

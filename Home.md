@@ -6,7 +6,7 @@
 - [Communication Functions](Communication-Functions) ("comm.c")
 - [OS Functions](OS-Functions) ("os.c")
 - [EEPROM Functions](EEPROM-Functions) ("eeprom.c")
-- [14-Segment Functions](14-Segment-Functions) ("seg14.c")
+- [14-Segment Display](14-Segment-Display) ("seg14.c")
 
 **For Techage only:**
 

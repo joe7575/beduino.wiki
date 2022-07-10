@@ -1,29 +1,17 @@
+Import the file `eeprom.c` to be able to use the function.
+
+### seg14_putchar
+
+Output a character ('A' - 'Z', '0' - '9') to the display
+
 ```c
-import "ta_iom.c"
+seg14_putchar(port, c);
+```
 
-static var Chars[] = {
-  0x2237, 0x0A8F, 0x0039, 0x088F, 0x2039, 0x2031, 0x023D, 0x2236,
-  0x0889, 0x001E, 0x2530, 0x0038, 0x0176, 0x0476, 0x003F, 0x2233,
-  0x043F, 0x2633, 0x222D, 0x0881, 0x003E, 0x1130, 0x1436, 0x1540,
-  0x0940, 0x1109 };
+### seg14_putdigit
 
-static var Numbers[] = {
-  0x003F, 0x0106, 0x221B, 0x020F, 0x2226, 0x222D, 0x223D, 0x0901,
-  0x223F, 0x222F};
+Output a digit (0 - 9) to the display.
 
-func seg14_putchar(port, c) {
-  var i;
-  
-  if(c > 64) {
-    i = c - 65;  // A - Z
-    send_cmnd(port, 16, &Chars[i]); 
-  } else {
-    i = c - 48;  // 0 - 9 
-    send_cmnd(port, 16, &Numbers[i]); 
-  }
-}
-
-func seg14_putdigit(port, val) {
-  send_cmnd(port, 16, &Numbers[val]); 
-}
+```c
+seg14_putdigit(port, val);
 ```

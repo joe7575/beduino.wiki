@@ -26,12 +26,12 @@ Returns the time in seconds (0 - 65535)
 var t = get_sec_time();
 ```
 
-### get_msec_time
+### get_time
 
 Returns the time in milliseconds (0 - 65535)
 
 ```c
-var t = get_msec_time();
+var t = get_time();
 ```
 
 ### get_random

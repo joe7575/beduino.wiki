@@ -8,7 +8,7 @@ e2p_erase();
 
 ### e2p_read_value
 
-Returns the value from the given EEPROM address
+Returns the value from the given EEPROM address.
 
 ```c
 value = e2p_read_value(address);
@@ -16,10 +16,10 @@ value = e2p_read_value(address);
 
 ### e2p_write_value
 
-Write a value to the given EEPROM address
+Write a value to the given EEPROM address.
 
 ```c
-e2p_write_value(address, value;
+e2p_write_value(address, value);
 ```
 
 ### e2p_read_block
@@ -33,6 +33,13 @@ e2p_read_block(address, buffer, number);
 - *buffer* is for the result
 - *number* is the number of words to be read (<= size of the array *buffer*)
 
+**Example:**
+
+```c
+e2p_read_block(0x100, buff, SIZE);
+```
+
+
 ### e2p_write_block
 
 Write given values to the EEPROM starting at the given address.
@@ -44,3 +51,8 @@ e2p_write_block(address, buffer, number);
 - *buffer* is the array with the values to be written
 - *number* is the number of words to be written
 
+**Example:**
+
+```c
+e2p_write_block(0x100, buff, SIZE);
+```

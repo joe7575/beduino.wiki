@@ -1,4 +1,4 @@
-## 
+Import the file `os.c` to be able to use the function.
 
 Beduino supports the following "OS" like function:
 

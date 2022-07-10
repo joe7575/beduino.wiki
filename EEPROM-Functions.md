@@ -1,3 +1,5 @@
+Import the file `eeprom.c` to be able to use the function.
+
 ### e2p_erase
 
 Erase the EEPROM.

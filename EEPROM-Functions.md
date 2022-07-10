@@ -1,4 +1,4 @@
-Import the file `eeprom.c` to be able to use the function.
+Import the file `eeprom.c` to be able to use the functions.
 
 ### e2p_erase
 

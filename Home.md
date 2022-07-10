@@ -11,8 +11,8 @@
 **For Techage only:**
 
 - [Techage command reference](https://github.com/joe7575/beduino/blob/main/BEPs/bep-005_ta_cmnd.md)
-- [Techage I/O Module Functions](https://github.com/joe7575/techage/blob/master/manuals/ta_iom.md)
-- [Techage Key/Value Store Functions](https://github.com/joe7575/techage/blob/master/manuals/ta_kvstore.md)
+- [Techage I/O Module Functions](https://github.com/joe7575/techage/blob/master/manuals/ta_iom.md) ("ta_iom.c")
+- [Techage Key/Value Store Functions](https://github.com/joe7575/techage/blob/master/manuals/ta_kvstore.md) ("ta_kvstore.c")
 
 **Examples**
 

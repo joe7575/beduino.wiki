@@ -1,36 +1,46 @@
-```c
-// Erase the EEPROM
-func e2p_erase() {
-  return system(0x60, 0);
-}
-```
+### e2p_erase
+
+Erase the EEPROM.
 
 ```c
-// Returns the value from the given EEPROM address
-func e2p_read_value(address) {
-  return system(0x61, address);
-}
+e2p_erase();
 ```
 
-```c
-// Write a value to the given EEPROM address
-func e2p_write_value(address, value) {
-  return system(0x62, address, value);
-}
-```
+### e2p_read_value
+
+Returns the value from the given EEPROM address
 
 ```c
-// Returns the number of values from the EEPROM starting 
-// at the given address.
-func e2p_read_block(address, buff, num) {
-  return system(0x63, address, buff, num);
-}
+value = e2p_read_value(address);
 ```
 
+### e2p_write_value
+
+Write a value to the given EEPROM address
+
 ```c
-// Write given values to the EEPROM starting 
-// at the given address.
-func e2p_write_block(address, buff, num) {
-  return system(0x64, address, buff, num);
-}
+e2p_write_value(address, value;
 ```
+
+### e2p_read_block
+
+Returns the number of values from the EEPROM starting at the given address.
+
+```c
+e2p_read_block(address, buffer, number);
+```
+
+- *buffer* is for the result
+- *number* is the number of words to be read (<= size of the array *buffer*)
+
+### e2p_write_block
+
+Write given values to the EEPROM starting at the given address.
+
+```c
+e2p_write_block(address, buffer, number);
+```
+
+- *buffer* is the array with the values to be written
+- *number* is the number of words to be written
+

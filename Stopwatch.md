@@ -8,13 +8,13 @@ The program is divided into 4 files:
 
 ```c
 // Standard libs
-import "seg14.c"
-import "ta_iom.c"
-import "stdlib.asm"
-import "string.asm"
-import "eeprom.c"
-import "ta_iom.c"
-import "os.c"
+import "lib/seg14.c"
+import "lib/ta_iom.c"
+import "sys/stdlib.asm"
+import "sys/string.asm"
+import "lib/eeprom.c"
+import "lib/ta_iom.c"
+import "sys/os.c"
 
 // Configuration
 const STRT = 0;   // button

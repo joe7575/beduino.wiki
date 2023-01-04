@@ -20,11 +20,11 @@ var heights[] = {4, 5};
 ### File `lift.c`
 
 ```c
-import "ta_cmnd.c"
-import "ta_iom.c"
-import "stdlib.asm"
-import "stdio.asm"
-import "math.asm"
+import "lib/ta_cmnd.c"
+import "lib/ta_iom.c"
+import "sys/stdlib.asm"
+import "sys/stdio.asm"
+import "sys/math.asm"
 import "linit.c"
 
 var route[] = {0,0,0};

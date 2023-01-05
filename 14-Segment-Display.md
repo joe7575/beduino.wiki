@@ -21,3 +21,15 @@ Output a digit (0 - 9) to the display.
 ```c
 seg14_putdigit(port, val);
 ```
+
+### seg14_putstr
+
+Output a string ('A' - 'Z', ' ', '0' - '9') to the display.
+
+The number of display blocks must correspond to the string length
+and the port numbers must increase from left to right.
+
+```c
+seg14_putstr(base_port, s);
+```
+

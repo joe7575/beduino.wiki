@@ -1,8 +1,8 @@
 ## Manuals and further Info
 
 - [Beduino manual](https://github.com/joe7575/beduino/blob/main/manual/manual_EN.md)
-- [Programming Language](https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference)
-- [Standard Library Functions](https://github.com/joe7575/vm16/wiki/Cipol-Language-Reference) ("stdio.asm", "stdlib.asm", "math.asm", "mem.asm", "string.asm")
+- [Programming Language](https://github.com/joe7575/vm16/wiki/mC-Language-Reference)
+- [Standard Library Functions](https://github.com/joe7575/vm16/wiki/mC-Language-Reference) ("stdio.asm", "stdlib.asm", "math.asm", "mem.asm", "string.asm")
 - [Communication Functions](Communication-Functions) ("comm.c")
 - [OS Functions](OS-Functions) ("os.c")
 - [EEPROM Functions](EEPROM-Functions) ("eeprom.c")

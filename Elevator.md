@@ -10,7 +10,6 @@ See [YT Video](https://youtu.be/3HYLsLT56fQ) (German language with English subti
 const LIFT   = 0;
 const TOWER  = 1;
 const DOORS  = 8;  // base address
-const INPUT  = 24;
 
 const NUM_FLOORS = 3;
 
@@ -20,12 +19,16 @@ var heights[] = {4, 5};
 ### File `lift.c`
 
 ```c
-import "lib/ta_cmnd.c"
-import "lib/ta_iom.c"
+import "lib/techage.c"
 import "sys/stdlib.asm"
 import "sys/stdio.asm"
 import "sys/math.asm"
 import "linit.c"
+
+const COLOR = 2;
+var IO_RED   = "\003";
+var IO_AMBER = "\002";
+var IO_GREEN = "\001";
 
 var route[] = {0,0,0};
 var last_floor = 0;
@@ -36,9 +39,7 @@ func init() {
   var i;
   var port;
 
-  output(TOWER, IO_AMBER);
-  // reset input latch
-  input(INPUT);
+  send_cmnd(TOWER, COLOR, IO_AMBER);
 
   // close all doors
   for(i = 0; i < NUM_FLOOR_CTLR; i++) {
@@ -49,7 +50,7 @@ func init() {
   // reset lift
   send_cmnd(LIFT, 19, "");
   sleep(30);
-  output(TOWER, IO_GREEN);
+  send_cmnd(TOWER, COLOR, IO_GREEN);
 }
 
 func calc_height(dest_floor) {
@@ -72,12 +73,12 @@ func calc_height(dest_floor) {
 func open_doors(floor) {
   var port;
 
-  output(TOWER, IO_RED);
+  send_cmnd(TOWER, COLOR, IO_RED);
   port = DOORS + floor * 2;
   send_cmnd(port + 0, 11, "\001");
   send_cmnd(port + 1, 11, "\001");
   sleep(10);
-  output(TOWER, IO_GREEN);
+  send_cmnd(TOWER, COLOR, IO_GREEN);
   last_floor = floor;
   timeout = 30;
 }
@@ -85,31 +86,33 @@ func open_doors(floor) {
 func close_doors(floor) {
   var port;
 
-  output(TOWER, IO_RED);
+  send_cmnd(TOWER, COLOR, IO_RED);
   port = DOORS + floor * 2;
   send_cmnd(port + 0, 11, "\002");
   send_cmnd(port + 1, 11, "\002");
   sleep(10);
-  output(TOWER, IO_GREEN);
+  send_cmnd(TOWER, COLOR, IO_GREEN);
 }
 
 func move_lift(floor) {
   var h;
 
-  output(TOWER, IO_RED);
+  send_cmnd(TOWER, COLOR, IO_RED);
   h = calc_height(floor);
   route[1] = h;
   send_cmnd(LIFT, 18, route);
   sleep(20 + abs(h));
   last_floor = floor;
-  output(TOWER, IO_GREEN);
+  send_cmnd(TOWER, COLOR, IO_GREEN);
 }
 
 func loop() {
   var val;
+  var port;
 
-  if(event()) {
-    val = input(INPUT);
+  port = get_next_inp_port();
+  if(port != 0xffff) {
+    val = input(port);
     if(val < 10) {
       if(val != last_floor) {
         move_lift(val);

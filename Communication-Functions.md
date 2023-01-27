@@ -32,7 +32,7 @@ Note: Word 0 of each messages buffer is the *msg size*, which is the number of w
 - *address* is the number of the broker  
 - *msg* is message array with size, topic, and additional data. like:
   
-  `msg = {size, topic, data, ...};`
+  `var msg[] = {size, topic, data, ...};`
 
 ```c
 publish_msg(address, msg)

@@ -244,6 +244,15 @@ func loop() {
 
 ### Configuration of the I/O Ports
 
+#### Input Module (#0)
+
+![screenshot_20230127_181702](https://user-images.githubusercontent.com/17710938/215152779-92aac704-4b33-4b4b-b02e-eed2169a0d0c.png)
+
+#### I/O Module (#8)
+
+![screenshot_20230127_181711](https://user-images.githubusercontent.com/17710938/215152812-92b9f3cc-5ebb-46e6-84ee-91dd598b27bf.png)
+
+
 ### Building Instructions
 
 The stopwatch has a start and a stop button. The start button can be placed far away (The controller's map block does not need to be loaded for the clock to start, the timings are stored in the TA4 buttons).

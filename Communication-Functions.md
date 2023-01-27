@@ -13,7 +13,7 @@ send_msg(address, msg)
 
 ### recv_msg
 
-Receive a message via router.
+Receive a message via the local router.
 Function returns the sender address or 0.
 
 - *buff* is for the message
@@ -29,7 +29,7 @@ Send a message to the broker.
 
 Note: Word 0 of each messages buffer is the *msg size*, which is the number of words without the *msg size* word itself!
 
-- *address* is the number of the broker
+- *address* is the number of the broker  
 - *msg* is message payload (array/string)
   `msg = [size, topic, data...]`
 

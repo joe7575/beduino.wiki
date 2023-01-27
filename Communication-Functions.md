@@ -30,7 +30,7 @@ Send a message to the broker.
 Note: Word 0 of each messages buffer is the *msg size*, which is the number of words without the *msg size* word itself!
 
 - *address* is the number of the broker  
-- *msg* is message payload (array/string)
+- *msg* is message payload (array/string)</br>
   `msg = [size, topic, data...]`
 
 ```c

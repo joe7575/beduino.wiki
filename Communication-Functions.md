@@ -58,7 +58,7 @@ Request a message from the broker. The response is received asynchron via 'recv_
 
 The broker only sends the response when it has received a new message.
 
-Function returns 1 (success) or 0 (no msg).
+Function returns 1 (success) or 0 (error).
 
 - *address* is the number of the broker
 - *topic* is the message topic number

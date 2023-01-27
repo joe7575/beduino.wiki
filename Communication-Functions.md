@@ -30,24 +30,36 @@ Send a message to the broker.
 Note: Word 0 of each messages buffer is the *msg size*, which is the number of words without the *msg size* word itself!
 
 - *address* is the number of the broker
-- *topic* is the message topic number
 - *msg* is message payload (array/string)
+  `msg = [size, topic, data...]`
 
 ```c
-publish_msg(address, topic, msg)
+publish_msg(address, msg)
 ```
 
-### request_msg
+### fetch_msg
 
 Read a message from the broker.
 Function returns 1 (success) or 0 (no msg).
 
 - *address* is the number of the broker
 - *topic* is the message topic number
-- *buff* is for the message
+- *buff* is a buffer, used for the received message
 - *size* is the size of *buff* in words
 
 ```c
-request_msg(address, topic, buff, size)
+fetch_msg(address, topic, buff, size)
+```
+
+### request_msg
+
+Request a message from the broker. The response is received asynchron via 'recv_msg'.
+Function returns 1 (success) or 0 (no msg).
+
+- *address* is the number of the broker
+- *topic* is the message topic number
+
+```c
+request_msg(address, topic)
 ```
 

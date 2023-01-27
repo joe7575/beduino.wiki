@@ -1,4 +1,4 @@
-![screenshot_20220710_122936](https://user-images.githubusercontent.com/17710938/178141154-82ca6448-44ac-48b1-ae8d-ddb4b74f8018.png)
+![stopuhr](https://user-images.githubusercontent.com/17710938/215150873-69d198b6-52bf-46e7-b305-4333379ae058.png)
 
 Example of a stopwatch with displays for the last 5 results and the top 5 results.
 
@@ -8,26 +8,25 @@ The program is divided into 4 files:
 
 ```c
 // Standard libs
-import "lib/seg14.c"
-import "lib/ta_iom.c"
+import "sys/os.c"
 import "sys/stdlib.asm"
 import "sys/string.asm"
+import "lib/seg14.c"
 import "lib/eeprom.c"
-import "lib/ta_iom.c"
-import "sys/os.c"
+import "lib/techage.c"
 
 // Configuration
 const STRT = 0;   // button
 const STOP = 1;   // button
-const LCD1 = 2;   // last 5
-const LCD2 = 3;   // top 5
 const SEG1 = 8;   // tenth
 const SEG2 = 9;   // seconds
 const SEG3 = 10;  // seconds
 const SEG4 = 11;  // minutes
 const SEG5 = 12;  // minutes
+const LCD1 = 13;  // last 5
+const LCD2 = 14;  // top 5
 
-const MIN_DT = 600;  // Minimum time: 1 min
+const MIN_DT = 100;  // Minimum time: 1 min
 const MAX_DT = 1800; // Maximum time: 3 min
 ```
 
@@ -191,7 +190,6 @@ func init() {
   seg14_output_time("00:00.0");
   State = WAITFOR_START;
   Cnt = 0;
-  event();
 }
 
 func loop() {
@@ -199,8 +197,10 @@ func loop() {
   var time;
   var dt;
   var s;
+  var port;
 
-  if(event()) {
+  port = get_next_inp_port();
+  if(port != 0xffff) {
     if(State == WAITFOR_START) {
       t = start();
       if(t > 0) {
@@ -244,8 +244,6 @@ func loop() {
 
 ### Configuration of the I/O Ports
 
-![stopuhr](https://user-images.githubusercontent.com/17710938/178140471-2018fc32-cafb-4006-b6b7-ff7073541099.png)
-
 ### Building Instructions
 
 The stopwatch has a start and a stop button. The start button can be placed far away (The controller's map block does not need to be loaded for the clock to start, the timings are stored in the TA4 buttons).
@@ -253,7 +251,7 @@ The stopwatch has a start and a stop button. The start button can be placed far 
 > **Note:**
 Both buttons must be configured with the open-end wrench (Techage Info Tool) so that they only send a "1" and no on/off sequence.
 
-The stopwatch needs two I/O modules and two techage XL displays.
+The stopwatch needs one I/O module, one Input module, and two techage XL displays.
 
 The Beduino controller must be equipped with EEPROM chip to be able to store the top 5 result.
 

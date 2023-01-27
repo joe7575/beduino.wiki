@@ -56,6 +56,8 @@ fetch_msg(address, topic, buff, size)
 
 Request a message from the broker. The response is received asynchron via 'recv_msg'.
 
+The broker only sends the response when it has received a new message.
+
 Function returns 1 (success) or 0 (no msg).
 
 - *address* is the number of the broker

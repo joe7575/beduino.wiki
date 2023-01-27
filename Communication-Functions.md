@@ -1,6 +1,6 @@
 ### send_msg
 
-Send a message via router.
+Send a message via router to another controller.
 
 Note: Word 0 of each messages buffer is the *msg size*, which is the number of words without the *msg size* word itself!
 

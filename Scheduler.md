@@ -5,14 +5,14 @@ E.g. the value 0 occurs every second time. Code in section `slot0` will be execu
 
 The following table shows all time slots:
 
-| Value | Every      | cycle time |
+| Value | Every      | Cycle time |
 | ----- | ---------- | ---------- |
 | 0     | 2nd call   | 400 ms     |
 | 1     | 4th call   | 800 ms     |
 | 2     | 8th call   | 1.6 s      |
 | 3     | 16th call  | 3.2 s      |
 | 4     | 32th call  | 6.4 s      |
-| 5     | 64th call  | 12. 8 s    |
+| 5     | 64th call  | 12.8 s     |
 | 6     | 128th call | 25.6 s     |
 
 

@@ -22,7 +22,7 @@ import "sys/math.asm"
 
 static var cycle = 0;
 static var jump_tbl[] = {&&slot0, &&slot1, &&slot2, &&slot3, 
-                         &&slot4, &&slot5, &&default};
+                         &&slot4, &&slot5, &&slot6, &&default};
 func time_slot(cycle) {
   _asm_ {
     move A, [SP+1]
@@ -49,27 +49,31 @@ func loop() {
   while(0) {
 
     slot0:
-      putstr("Every 2 times\n");
+      putstr("Every 2nd times\n");
       break;
 
     slot1:
-      putstr("Every 4 times\n");
+      putstr("Every 4th times\n");
       break;
 
     slot2:
-      putstr("Every 8 times\n");
+      putstr("Every 8th times\n");
       break;
 
     slot3:
-      putstr("Every 16 times\n");
+      putstr("Every 16th times\n");
       break;
 
     slot4:
-      putstr("Every 32 times\n");
+      putstr("Every 32th times\n");
       break;
 
     slot5:
-      putstr("Every 64 times\n");
+      putstr("Every 64th times\n");
+      break;
+
+    slot6:
+      putstr("Every 128th times\n");
       break;
 
     default:

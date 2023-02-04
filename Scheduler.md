@@ -80,6 +80,9 @@ func loop() {
       putstr("Default\n");
       break;
   }
-  //sleep(2); This line should be enabled for this 'putstr' example, but not for a real case application.
+
+  // This line should be enabled for this 'putstr' example,
+  //but not for a real case application.
+  //sleep(2); 
 }
 ```

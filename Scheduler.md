@@ -82,7 +82,7 @@ func loop() {
   }
 
   // This line should be enabled for this 'putstr' example,
-  //but not for a real case application.
+  // but not for a real case application.
   //sleep(2); 
 }
 ```

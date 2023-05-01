@@ -10,7 +10,7 @@
 
 **For Techage only:**
 
-- [Techage manual](https://github.com/joe7575/beduino/blob/main/manual/techage_EN.md)
+- [Beduino for Techage](https://github.com/joe7575/beduino/blob/main/manual/techage_EN.md)
 - [Techage functions](https://github.com/joe7575/beduino/blob/main/manual/techage.md) ("techage.c")
 - [Techage command reference](https://github.com/joe7575/beduino/blob/main/BEPs/bep-005_ta_cmnd.md) ("BEP 005")
 - [Techage Key/Value Store Functions](https://github.com/joe7575/techage/blob/master/manuals/ta_kvstore.md) ("ta_kvstore.c")
